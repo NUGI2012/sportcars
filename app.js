@@ -1,0 +1,10 @@
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+    contactForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+        document.getElementById("message").textContent =
+            "Thank you! Your message has been received.";
+        contactForm.reset();
+    });
+}
